@@ -1,1 +1,1 @@
-# Inlay-website
+# inlay-website
